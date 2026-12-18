@@ -2,7 +2,7 @@
 google.com, pub-3094612490759122, DIRECT, f08c47fec0942fa0
 
 # Meta Audience Network (via AdMob mediation)
-facebook.com, 1826341448462613, RESELLER, c3e20eee3f780d68
+facebook.com, 1826341448462613, DIRECT, c3e20eee3f780d68
 
 # Unity Ads (via AdMob mediation)
 unity.com, 170266200, DIRECT, 96cabb5fbdde37a7
